@@ -3,7 +3,6 @@
 
 I build **production-ready AI services** across **agentic AI, enterprise RAG, AI agents, and LLM applications**, from secure tool use and retrieval to deployment, monitoring, and governance. I also work on **LoRA fine-tuning** and **model and agent evaluation**.
 
-`LangGraph` · `MCP` · `FastAPI` · `PostgreSQL / pgvector` · `Docker` · `Kubernetes`
 
 [LinkedIn](https://www.linkedin.com/in/nehal-vaghasiya/) · [Hugging Face](https://huggingface.co/nehal-vaghasiya) · [Writing](https://substack.com/@nehalvaghasiya)
 
