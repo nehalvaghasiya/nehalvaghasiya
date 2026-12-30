@@ -27,6 +27,12 @@ I build **production-ready AI services** across **agentic AI, enterprise RAG, AI
 
 **Hugging Face collections:** [From Scratch](https://huggingface.co/collections/nehal-vaghasiya/models-from-scratch) · [Vision LLMs](https://huggingface.co/collections/nehal-vaghasiya/finetuned-vision-llms) · [LoRA / QLoRA](https://huggingface.co/collections/nehal-vaghasiya/lora-and-qlora-adapters)
 
+## Open source contributions
+
+- **[gnt-ai/gnt](https://github.com/gnt-ai/gnt)** - Added a Google ADK example that enforces policy checks over MCP before executing agent-initiated refunds. [PR #319](https://github.com/gnt-ai/gnt/pull/319)
+
+[View all merged contributions](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Anehalvaghasiya+-user%3Anehalvaghasiya+is%3Amerged&type=pullrequests) · [Open pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Anehalvaghasiya+-user%3Anehalvaghasiya+is%3Aopen+draft%3Afalse&type=pullrequests)
+
 ## GitHub activity
 
 <p align="center">
