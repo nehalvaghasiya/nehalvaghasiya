@@ -29,6 +29,7 @@ I build **production-ready AI services** across **agentic AI, enterprise RAG, AI
 
 ## Open source contributions
 
+- **[i-am-bee/beeai-framework](https://github.com/i-am-bee/beeai-framework)** - Updated the Python `RequirementAgent` to save completed tool calls and their results in conversation memory when a run is aborted. [PR #2300](https://github.com/i-am-bee/beeai-framework/pull/2300)
 - **[gnt-ai/gnt](https://github.com/gnt-ai/gnt)** - Added a Google ADK example that enforces policy checks over MCP before executing agent-initiated refunds. [PR #319](https://github.com/gnt-ai/gnt/pull/319)
 
 [View all merged contributions](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Anehalvaghasiya+-user%3Anehalvaghasiya+is%3Amerged&type=pullrequests) · [Open pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Anehalvaghasiya+-user%3Anehalvaghasiya+is%3Aopen+draft%3Afalse&type=pullrequests)
