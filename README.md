@@ -95,7 +95,7 @@ I build **production-ready AI services** across **agentic AI, enterprise RAG, AI
 
 [Explore repositories](https://github.com/nehalvaghasiya?tab=repositories)
 
-<details>
+<details open>
 <summary>GitHub activity</summary>
 
 <p align="center">
